@@ -28,7 +28,8 @@ require (
 	github.com/stretchr/testify v1.7.0
 	go.uber.org/multierr v1.8.0 // indirect
 	go.uber.org/zap v1.21.0
-	golang.org/x/sys v0.0.0-20210510120138-977fb7262007
+	golang.org/x/net v0.17.0 // indirect
+	golang.org/x/sys v0.13.0
 	golang.org/x/time v0.0.0-20181108054448-85acf8d2951c
 	gopkg.in/check.v1 v1.0.0-20190902080502-41f04d3bba15 // indirect
 )
